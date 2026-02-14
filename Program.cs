@@ -10,7 +10,7 @@ internal class Program
         Console.WriteLine("Welcome To Test Project");
         Console.Write("Enter Name: ");
         name = Console.ReadLine();
-
-        Console.WriteLine("Good Morning " + name + "!");
+        
+        Console.WriteLine("Good Morning " + name + "!!");
     }
 }
